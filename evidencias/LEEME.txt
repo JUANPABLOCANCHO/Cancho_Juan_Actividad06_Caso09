@@ -1,0 +1,2 @@
+Capturas reales de instalación, P01, integración, variación, MySQLi y auditoría.
+El CSV es el archivo exportado desde el sistema. Ver evidencias.md para los resultados y el recorrido manual pendiente.

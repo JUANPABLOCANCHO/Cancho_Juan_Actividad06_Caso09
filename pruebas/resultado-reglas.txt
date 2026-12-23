@@ -1,0 +1,16 @@
+OK recargo 16:14:59 / tolerancia 15
+OK recargo 16:15:00 / tolerancia 15
+OK recargo 16:15:01 / tolerancia 15
+OK recargo 17:15:00 / tolerancia 15
+OK recargo 17:15:01 / tolerancia 15
+OK recargo 17:16:00 / tolerancia 15
+OK recargo 16:15:00 / tolerancia 20
+OK recargo 17:16:00 / tolerancia 20
+OK recargo 17:20:00 / tolerancia 20
+OK recargo 17:20:01 / tolerancia 20
+OK normalizar hora
+OK serie repetida
+OK dano sin descripcion
+OK fecha invalida
+OK huella cambia con la version
+OK huella cambia con el contenido

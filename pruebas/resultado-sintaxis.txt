@@ -1,0 +1,15 @@
+No syntax errors detected in ./config/ejemplo.php
+No syntax errors detected in ./pruebas/concurrencia.php
+No syntax errors detected in ./pruebas/consulta_mysqli.php
+No syntax errors detected in ./pruebas/entorno.php
+No syntax errors detected in ./pruebas/integracion.php
+No syntax errors detected in ./pruebas/preparar.php
+No syntax errors detected in ./pruebas/reglas.php
+No syntax errors detected in ./public/index.php
+No syntax errors detected in ./src/Controlador.php
+No syntax errors detected in ./src/Reglas.php
+No syntax errors detected in ./src/Reporte.php
+No syntax errors detected in ./src/RepositorioPDO.php
+No syntax errors detected in ./src/ServicioRetorno.php
+No syntax errors detected in ./src/bootstrap.php
+No syntax errors detected in ./vistas/panel.php
