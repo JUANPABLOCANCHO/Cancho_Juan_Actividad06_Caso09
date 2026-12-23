@@ -1,0 +1,21 @@
+{
+    "_readme": [
+        "Proyecto sin dependencias externas"
+    ],
+    "content-hash": "d07e5a0b5d74a152fb933e051cd92a67",
+    "packages": [],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": [],
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": ">=8.1",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*",
+        "ext-mysqli": "*"
+    },
+    "platform-dev": [],
+    "plugin-api-version": "2.6.0"
+}
